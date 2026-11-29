@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "soulreaper:zombie_soul_fragment",
+    "soulreaper:zombie_soul_fragment",
+    "soulreaper:zombie_soul_fragment",
+    "soulreaper:zombie_soul_fragment",
+    "soulreaper:zombie_soul_fragment"
+  ],
+  "result": { "id": "soulreaper:zombie_soul", "count": 1 }
+}
